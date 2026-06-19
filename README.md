@@ -111,3 +111,7 @@ Greenfield and self-contained: the journal format, CLI, orchestrator logic, and
 coordination semantics are implemented and tested (`zig build test`). The
 agent/harness runtime is specified by `docs/agent-protocol.md`; wiring it to a
 concrete agent framework is left to the harness author.
+
+## License
+
+Licensed under the Mozilla Public License 2.0. See [`LICENSE`](LICENSE).
